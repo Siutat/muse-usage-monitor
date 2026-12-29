@@ -1,0 +1,10 @@
+{
+  "client_id": "https://siutat.github.io/muse-usage-monitor/client.json",
+  "client_name": "Nova AI Usage Monitor",
+  "redirect_uris": ["https://agent.meta.ai/api/hatch/oauth/callback"]
+}
+
+
+
+
+
